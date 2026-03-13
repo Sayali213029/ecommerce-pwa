@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SmartShop</title>
+
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+
+<meta name="theme-color" content="#2c3e50">
+</head>
+
+<body>
+
+<header>
+<h1>Welcome to SmartShop</h1>
+<p>Best online shopping store</p>
+</header>
+
+<section class="products">
+<div class="product">
+<img src="images/phone.jpg" width="150">
+<h2>Smartphone</h2>
+<p>Price: ₹15,000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="images/laptop.jpg" width="150">
+<h2>Laptop</h2>
+<p>Price: ₹55,000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="images/headphone.jpg" width="150">
+<h2>Headphones</h2>
+<p>Price: ₹2,000</p>
+<button>Add to Cart</button>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 SmartShop E-commerce PWA</p>
+</footer>
+
+<script>
+if ("serviceWorker" in navigator) {
+window.addEventListener("load", () => {
+navigator.serviceWorker.register("service-worker.js")
+.then(reg => console.log("Service Worker Registered"))
+.catch(err => console.log("Service Worker Failed"));
+});
+}
+</script>
+
+</body>
+</html>
